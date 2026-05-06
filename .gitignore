@@ -1,0 +1,51 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IDE / Editor
+*.iml
+*.ipr
+*.iws
+.idea/
+/vscode/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+.meteor/
+
+# Build outputs
+/build/
+*/build/
+/ios/Flutter/Flutter.framework/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+/coverage/
+
+# Generated metadata
+.metadata
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android Studio artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Symbolication / obfuscation
+app.*.symbols
+app.*.map.json
